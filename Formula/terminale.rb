@@ -1,20 +1,20 @@
 class Terminale < Formula
   desc "A native, cross-platform, GPU-accelerated terminal — Windows, macOS, Linux"
   homepage "https://stackbyte.dev/terminale"
-  version "0.1.58"
+  version "0.1.59"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/fbrzlarosa/terminale/releases/download/v0.1.58/terminale-aarch64-apple-darwin.tar.gz"
-      sha256 "c517d70bfbdafb144bc48acaf4893e0635873ef378250bea125402541c6ee142"
+      url "https://github.com/fbrzlarosa/terminale/releases/download/v0.1.59/terminale-aarch64-apple-darwin.tar.gz"
+      sha256 "17b3758574c73d364c897fd15b1f3f8467af17a8440b1fd15a1bdf15f54b0a0f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/fbrzlarosa/terminale/releases/download/v0.1.58/terminale-x86_64-apple-darwin.tar.gz"
-      sha256 "4445a69b9861a66d03eb9fabfee064d163a74311349346d1ed4ee83e796156dd"
+      url "https://github.com/fbrzlarosa/terminale/releases/download/v0.1.59/terminale-x86_64-apple-darwin.tar.gz"
+      sha256 "a89e7d78192c814d23a3fd516c06faaeb714c91ee4f4af38eefe0623ad0186a8"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/fbrzlarosa/terminale/releases/download/v0.1.58/terminale-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "b3857a25844c297805d1e0e55cfd4ee6975cc394455d0bfe4a94fdb542c5d9fc"
+    url "https://github.com/fbrzlarosa/terminale/releases/download/v0.1.59/terminale-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "df2f2d6a8764753d476229194f913fdf2807de307a107d6c29ee076a47ed11b1"
   end
   license any_of: ["MIT", "Apache-2.0"]
 
